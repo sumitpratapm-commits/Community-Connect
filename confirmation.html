@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmed - Community Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="confirmation-page">
+
+        <div class="confirmation-box">
+
+            <div class="success-icon">✓</div>
+
+            <h1>Form Submitted Successfully!</h1>
+
+            <p id="confirmationText">
+                Thank you for submitting your booking request.
+            </p>
+
+            <p>
+                We appreciate your interest in Community Connect.
+            </p>
+
+            <a href="index.html" class="confirmation-btn">
+                Back to Home
+            </a>
+
+        </div>
+
+    </section>
+
+    <script>
+        const name = sessionStorage.getItem("bookingName");
+        const selectedEvent = sessionStorage.getItem("bookingEvent");
+
+        if (name && selectedEvent) {
+            document.getElementById("confirmationText").textContent =
+                "Thank you, " + name +
+                "! Your booking request for " + selectedEvent +
+                " has been submitted successfully.";
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Community Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>Community Connect</h2>
+        
+        </div>
+        <!-- Mobile Menu Button -->
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<!-- Contact Hero -->
+<section class="contact-hero">
+    <h1>Get in Touch With Us</h1>
+    <p>
+        Have a question or need more information?
+        We would love to hear from you.
+    </p>
+</section>
+
+<!-- Contact Information -->
+<section class="contact-information">
+
+    <div class="contact-info-card">
+        <div class="contact-icon">✉</div>
+        <h3>Email Us</h3>
+        <p>communityconnect@example.com</p>
+    </div>
+
+    <div class="contact-info-card">
+        <div class="contact-icon">☎</div>
+        <h3>Call Us</h3>
+        <p>020 0000 0000</p>
+    </div>
+
+    <div class="contact-info-card">
+        <div class="contact-icon">◷</div>
+        <h3>Opening Hours</h3>
+        <p>Monday – Friday: 9 AM – 5 PM</p>
+    </div>
+
+</section>
+
+<!-- Contact Form -->
+<section class="contact-section">
+
+    <div class="contact-description">
+        <h2>Send Us a Message</h2>
+
+        <p>
+            We welcome questions, suggestions and feedback
+            from everyone in our community.
+        </p>
+
+        <p>
+            Complete the form and let us know how we can help.
+            Our contact form is designed to make communication
+            simple and accessible.
+        </p>
+
+        <h3>We Are Here to Help</h3>
+
+        <p>
+            Whether you want to learn about our services,
+            upcoming events or community activities,
+            feel free to get in touch.
+        </p>
+    </div>
+
+    <div class="contact-form-box">
+
+        <form id="contactForm">
+
+            <label for="contactName">Full Name</label>
+            <input type="text" id="contactName" required
+                   placeholder="Enter your full name">
+
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" required
+                   placeholder="Enter your email address">
+
+            <label for="contactSubject">Subject</label>
+            <select id="contactSubject" required>
+                <option value="">Select a subject</option>
+                <option value="General Enquiry">General Enquiry</option>
+                <option value="Services">Services</option>
+                <option value="Events">Events</option>
+                <option value="Feedback">Feedback</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="contactMessage">Your Message</label>
+            <textarea id="contactMessage" rows="5" required
+                      placeholder="Write your message here..."></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- Bottom Section -->
+<section class="contact-bottom">
+    <h2>Let's Build a Stronger Community Together</h2>
+    <p>
+        Your ideas and feedback help us improve our
+        community services and activities.
+    </p>
+    <a href="events.html">Explore Our Events</a>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Community Connect. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
